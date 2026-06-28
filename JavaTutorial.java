@@ -26,5 +26,37 @@ public class JavaTutorial{
                : (time < 18) ? "Good afternoon."
                : "Good evening.";
         System.out.println(message);
+
+        boolean isAuthenticated=false;
+        boolean isAdmin = true ;
+        
+        if (isAuthenticated){
+            System.out.println("Authenticated users can have access, checking admin permission");
+            if (isAdmin){
+                System.out.println("You are also admin: Access Granted");
+            }
+            else{
+                System.out.println("Sorry: Only admins have access to these resources");
+            }
+        }
+        else{
+            System.out.println("You must be authenticated to have access");
+        }
+
+        // Switch statements in Java
+        String you = "me";
+        String name1;
+        switch (you) {
+            case "me":
+                name1="Jay";
+                break;
+        
+            default:
+                name1="Unidentified";
+                break;
+
+        }
+        System.out.println(name1);
+
     }
 }
